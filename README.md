@@ -23,7 +23,7 @@ Platform penyewaan kamera digital (*digicam rental*) bagian dari **Aventra Renta
 1. Pilih kamera, tanggal, dan durasi sewa (ketersediaan dicek otomatis).
 2. Isi data diri dan nomor WhatsApp, lalu kirim booking.
 3. Admin memeriksa dan mengonfirmasi booking.
-4. Pelanggan membayar **DP 40%** melalui payment gateway.
+4. Pelanggan membayar **DP 50%** melalui payment gateway.
 5. Atur jadwal pickup via WhatsApp, lalu lunasi sisa **60%** via transfer bank atau tunai saat ambil kamera.
 6. Kembalikan kamera dan admin menyelesaikan transaksi.
 
